@@ -1,4 +1,4 @@
-
+vozclara - seus direitos em português claro
 git init
 git branch -M main
 git add index.html
